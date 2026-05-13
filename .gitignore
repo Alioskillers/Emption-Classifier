@@ -30,9 +30,6 @@ outputs/run.log
 .env
 .env.*
 
-# Dataset cache (downloaded automatically)
-data/
-
 # IDEs
 .idea/
 .vscode/
